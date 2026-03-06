@@ -1,0 +1,29 @@
+2026-03-06 16:35:22,895 | INFO | serverest-tests | Iniciando teste: test_cadastrar_usuario_com_email_fixo[chromium]
+2026-03-06 16:35:22,897 | INFO | serverest-tests | Acessando página
+2026-03-06 16:35:26,767 | INFO | serverest-tests | Preenchendo cadastro
+2026-03-06 16:35:29,907 | INFO | serverest-tests | Sucesso: False
+2026-03-06 16:35:29,907 | INFO | serverest-tests | Email em uso: True
+2026-03-06 16:35:30,194 | INFO | serverest-tests | Screenshot salva em: screenshots/test_cadastrar_usuario_com_email_fixo[chromium].png
+2026-03-06 16:35:30,209 | INFO | serverest-tests | Vídeo salvo em: C:\Users\GABRIE~1.ALV\AppData\Local\Temp\playwright-pytest-m2b5dcll\54717940e6f0785f3632bb6610a046ef.webm
+2026-03-06 16:35:30,211 | INFO | serverest-tests | Teste PASSOU: test_cadastrar_usuario_com_email_fixo[chromium]
+2026-03-06 16:35:31,038 | INFO | serverest-tests | Iniciando teste: test_cadastro_usuario_administrador[chromium]
+2026-03-06 16:35:31,039 | INFO | serverest-tests | Acessando página de cadastro de usuário administrador
+2026-03-06 16:35:33,442 | INFO | serverest-tests | Preenchendo nome: Gabriel
+2026-03-06 16:35:33,442 | INFO | serverest-tests | Preenchendo email: gabriel.vinicius@gmail.com
+2026-03-06 16:35:33,442 | INFO | serverest-tests | Preenchendo senha
+2026-03-06 16:35:33,442 | INFO | serverest-tests | Marcando checkbox de administrador
+2026-03-06 16:35:36,627 | INFO | serverest-tests | URL atual: https://front.serverest.dev/cadastrarusuarios
+2026-03-06 16:35:36,627 | INFO | serverest-tests | Sucesso: False
+2026-03-06 16:35:36,627 | INFO | serverest-tests | Email já em uso: True
+2026-03-06 16:35:36,630 | INFO | serverest-tests | O sistema informou que o e-mail do administrador já está em uso.
+2026-03-06 16:35:36,852 | INFO | serverest-tests | Screenshot salva em: screenshots/test_cadastro_usuario_administrador[chromium].png
+2026-03-06 16:35:36,864 | INFO | serverest-tests | Vídeo salvo em: C:\Users\GABRIE~1.ALV\AppData\Local\Temp\playwright-pytest-m2b5dcll\4a2f57ef795bc86b7f1e35e88ec6db16.webm
+2026-03-06 16:35:36,866 | INFO | serverest-tests | Teste PASSOU: test_cadastro_usuario_administrador[chromium]
+2026-03-06 16:35:37,582 | INFO | serverest-tests | Iniciando teste: test_login_usuario_invalido[chromium]
+2026-03-06 16:35:37,583 | INFO | serverest-tests | Acessando página de login
+2026-03-06 16:35:39,925 | INFO | serverest-tests | Preenchendo email: gabriel.vinicius@gmail.com
+2026-03-06 16:35:39,925 | INFO | serverest-tests | Preenchendo senha inválida
+2026-03-06 16:35:41,922 | INFO | serverest-tests | Mensagem 'Email e/ou senha inválidos' visível? True
+2026-03-06 16:35:42,147 | INFO | serverest-tests | Screenshot salva em: screenshots/test_login_usuario_invalido[chromium].png
+2026-03-06 16:35:42,160 | INFO | serverest-tests | Vídeo salvo em: C:\Users\GABRIE~1.ALV\AppData\Local\Temp\playwright-pytest-m2b5dcll\63a47ca3e79476ee62a29fb78c549f0d.webm
+2026-03-06 16:35:42,161 | INFO | serverest-tests | Teste PASSOU: test_login_usuario_invalido[chromium]

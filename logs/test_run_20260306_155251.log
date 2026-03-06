@@ -1,0 +1,21 @@
+2026-03-06 15:53:00,825 | INFO | serverest-tests | Iniciando teste: test_cadastrar_usuario_com_email_fixo[chromium]
+2026-03-06 15:53:00,826 | INFO | serverest-tests | Acessando página
+2026-03-06 15:53:05,244 | INFO | serverest-tests | Preenchendo cadastro
+2026-03-06 15:53:08,389 | INFO | serverest-tests | Sucesso: False
+2026-03-06 15:53:08,389 | INFO | serverest-tests | Email em uso: True
+2026-03-06 15:53:08,663 | INFO | serverest-tests | Screenshot salva em: screenshots/test_cadastrar_usuario_com_email_fixo[chromium].png
+2026-03-06 15:53:08,677 | INFO | serverest-tests | Vídeo salvo em: C:\Users\GABRIE~1.ALV\AppData\Local\Temp\playwright-pytest-snjddelx\5ba4406aac407d29e09d72248c74d434.webm
+2026-03-06 15:53:08,680 | INFO | serverest-tests | Teste PASSOU: test_cadastrar_usuario_com_email_fixo[chromium]
+2026-03-06 15:53:09,491 | INFO | serverest-tests | Iniciando teste: test_cadastro_usuario_administrador[chromium]
+2026-03-06 15:53:09,493 | INFO | serverest-tests | Acessando página de cadastro de usuário administrador
+2026-03-06 15:53:11,855 | INFO | serverest-tests | Preenchendo nome: Gabriel
+2026-03-06 15:53:11,855 | INFO | serverest-tests | Preenchendo email: gabriel.vinicius@gmail.com
+2026-03-06 15:53:11,855 | INFO | serverest-tests | Preenchendo senha
+2026-03-06 15:53:11,855 | INFO | serverest-tests | Marcando checkbox de administrador
+2026-03-06 15:53:15,053 | INFO | serverest-tests | URL atual: https://front.serverest.dev/cadastrarusuarios
+2026-03-06 15:53:15,053 | INFO | serverest-tests | Sucesso: False
+2026-03-06 15:53:15,053 | INFO | serverest-tests | Email já em uso: True
+2026-03-06 15:53:15,056 | INFO | serverest-tests | O sistema informou que o e-mail do administrador já está em uso.
+2026-03-06 15:53:15,225 | INFO | serverest-tests | Screenshot salva em: screenshots/test_cadastro_usuario_administrador[chromium].png
+2026-03-06 15:53:15,238 | INFO | serverest-tests | Vídeo salvo em: C:\Users\GABRIE~1.ALV\AppData\Local\Temp\playwright-pytest-snjddelx\95c80cd58211e33689ec922823ee4ade.webm
+2026-03-06 15:53:15,239 | INFO | serverest-tests | Teste PASSOU: test_cadastro_usuario_administrador[chromium]

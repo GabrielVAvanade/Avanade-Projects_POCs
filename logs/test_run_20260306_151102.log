@@ -1,0 +1,8 @@
+2026-03-06 15:11:05,308 | INFO | serverest-tests | Iniciando teste: test_cadastrar_usuario_com_email_fixo[chromium]
+2026-03-06 15:11:05,310 | INFO | serverest-tests | Acessando página
+2026-03-06 15:11:09,119 | INFO | serverest-tests | Preenchendo cadastro
+2026-03-06 15:11:12,287 | INFO | serverest-tests | Sucesso: False
+2026-03-06 15:11:12,287 | INFO | serverest-tests | Email em uso: True
+2026-03-06 15:11:12,560 | INFO | serverest-tests | Screenshot salva em: screenshots/test_cadastrar_usuario_com_email_fixo[chromium].png
+2026-03-06 15:11:12,576 | INFO | serverest-tests | Vídeo salvo em: C:\Users\GABRIE~1.ALV\AppData\Local\Temp\playwright-pytest-9b0q0aqy\9e66e43d3d504b0e0f917d4ee92a7ee5.webm
+2026-03-06 15:11:12,581 | INFO | serverest-tests | Teste PASSOU: test_cadastrar_usuario_com_email_fixo[chromium]

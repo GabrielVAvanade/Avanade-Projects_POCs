@@ -1,0 +1,8 @@
+2026-03-06 16:21:50,905 | INFO | serverest-tests | Iniciando teste: test_login_usuario_invalido[chromium]
+2026-03-06 16:21:50,907 | INFO | serverest-tests | Acessando página de login
+2026-03-06 16:21:53,392 | INFO | serverest-tests | Preenchendo email: gabriel.vinicius@gmail.com
+2026-03-06 16:21:53,393 | INFO | serverest-tests | Preenchendo senha inválida
+2026-03-06 16:21:55,388 | INFO | serverest-tests | Mensagem 'Email e/ou senha inválidos' visível? True
+2026-03-06 16:21:55,601 | INFO | serverest-tests | Screenshot salva em: screenshots/test_login_usuario_invalido[chromium].png
+2026-03-06 16:21:55,617 | INFO | serverest-tests | Vídeo salvo em: C:\Users\GABRIE~1.ALV\AppData\Local\Temp\playwright-pytest-17o7k_zw\de92f803be0cf3de1c638e0e0c9df733.webm
+2026-03-06 16:21:55,620 | INFO | serverest-tests | Teste PASSOU: test_login_usuario_invalido[chromium]
